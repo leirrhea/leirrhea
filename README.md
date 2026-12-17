@@ -44,7 +44,7 @@ to be ported for people to make music with).
 
 | | App | What it is | Platform | Latest |
 |---|---|---|---|---|
-| <a href="https://github.com/leirrhea/mpc-virtual-controller"><img src="https://raw.githubusercontent.com/leirrhea/mpc-virtual-controller/main/screenshots/controller-wide.png" width="160" alt="MPC Virtual Controller"></a> | **[MPC Virtual Controller](https://github.com/leirrhea/mpc-virtual-controller)** | Windows desktop remote for MPC One/One+: live screen and touch, hardware buttons, pads with LED colours, Q-Link knobs/dial with rotation feedback, button LEDs, 5 panel skins and a widescreen Expander layout | Windows exe | [![release](https://img.shields.io/github/v/release/leirrhea/mpc-virtual-controller?include_prereleases&label=&color=2b2f36&labelColor=2b2f36)](https://github.com/leirrhea/mpc-virtual-controller/releases/latest) |
+| <a href="https://github.com/leirrhea/mpc-virtual-controller"><img src="https://raw.githubusercontent.com/leirrhea/mpc-virtual-controller/main/mpc_icon.png" width="96" alt="MPC Virtual Controller"></a> | **[MPC Virtual Controller](https://github.com/leirrhea/mpc-virtual-controller)** | Windows desktop remote for MPC One/One+: live screen and touch, hardware buttons, pads with LED colours, Q-Link knobs/dial with rotation feedback, button LEDs, 5 panel skins and a widescreen Expander layout | Windows exe | [![release](https://img.shields.io/github/v/release/leirrhea/mpc-virtual-controller?include_prereleases&label=&color=2b2f36&labelColor=2b2f36)](https://github.com/leirrhea/mpc-virtual-controller/releases/latest) |
 
 Requires the free [mpc-addin-remote](https://github.com/jacob-sabella/mpc-addin-remote)
 add-in and SSH on the MPC; the standalone exe needs no Python or MPC desktop software.
