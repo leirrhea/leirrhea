@@ -1,0 +1,57 @@
+<div align="center">
+
+# Leirrhea
+
+**Audio plugins and ports for Akai MPC standalone.**
+Free, open source, and built on the machines they run on.
+
+[![MPC plugin store](https://img.shields.io/badge/MPC%20plugin%20store-browse-ff6a00?style=for-the-badge)](https://open-mpc.github.io/)
+[![Install guide](https://img.shields.io/badge/How%20to%20install-2b2f36?style=for-the-badge)](https://open-mpc.github.io/install.html)
+
+[Plugins](#plugins) ? [Credits](#credits)
+
+</div>
+
+---
+
+## Plugins
+
+MPC OS VST2 plugins for MPC One / One+ / Live / X / Key and Force, built with the
+[OpenMPC](https://open-mpc.github.io/) tooling. Every plugin has a release page;
+the Latest badge always shows the current version.
+
+| | Plugin | What it is | Type | Latest |
+|---|---|---|---|---|
+| <a href="https://github.com/leirrhea/mpc-vst-banglama"><img src="https://raw.githubusercontent.com/leirrhea/mpc-vst-banglama/main/art/tile.png" width="120" alt="Baglama+"></a> | **[Baglama+](https://github.com/leirrhea/mpc-vst-banglama)** | MPC port of Safwan Matni's Baglama+ with AEU 53-TET makam scales, tremolo, reverb, tone shaping and presets | instrument | [![release](https://img.shields.io/github/v/release/leirrhea/mpc-vst-banglama?include_prereleases&label=&color=2b2f36&labelColor=2b2f36)](https://github.com/leirrhea/mpc-vst-banglama/releases/latest) |
+
+### Baglama+ highlights
+
+- 12 quarter-tone note switches (-50c), ADSR, output level and pitch-bend range,
+  plus Makam, Tremolo Rate/Depth, Reverb Mix/Size, Body and Bright.
+- 14 makam scales anchored at their tonic; white keys play the seven degrees,
+  black keys snap to the scale, and the scale is tuned at comma positions.
+- Six original SoundFont samples through an 8-tap Hann-windowed-sinc
+  interpolator, continuous-phase tremolo, stereo reverb and tone shelves.
+- 23 presets (`Makam: ...`, `Sound: ...`) in the MPC PRESET menu and an
+  `BAGLAMA+` touchscreen skin.
+- Builds for **Gen1 (armv7)** and **Gen2 (aarch64)** in one portable plugin folder.
+
+More MPC ports of [Safwan Matni](https://plugins4free.com/dev/14)'s freeware
+instruments are planned, with his permission (he kindly allows his VST plugins
+to be ported for people to make music with).
+
+## Credits
+
+- **Baglama+** original instrument, sound design and samples:
+  **Safwan Matni** (c) 2003, used and ported with permission. Free to share for
+  making music - keep the credit to him.
+- Build tooling, VST2 wrapper, skin renderer and release tooling:
+  [open-mpc/mpc-vst-plugins](https://github.com/open-mpc/mpc-vst-plugins)
+  (MIT, (c) 2026 sd88me and OpenMPC contributors).
+- Akai MPC Plugin SDK folder format:
+  [inmusic-software/mpc-plugin-builder-sdk](https://github.com/inmusic-software/mpc-plugin-builder-sdk)
+  (MIT) and the public [MPC SDK](https://github.com/inmusic-software/mpc-sdk) docs.
+- Reverse-engineering tools used for the port (not distributed): Ghidra (NSA,
+  Apache-2.0), REA (morluto/rea, MIT), pefile, capstone.
+
+*Unofficial projects; not affiliated with or endorsed by Akai Professional / inMusic.*
