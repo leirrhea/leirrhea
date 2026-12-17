@@ -8,7 +8,7 @@ Free, open source, and built on the machines they run on.
 [![MPC plugin store](https://img.shields.io/badge/MPC%20plugin%20store-browse-ff6a00?style=for-the-badge)](https://open-mpc.github.io/)
 [![Install guide](https://img.shields.io/badge/How%20to%20install-2b2f36?style=for-the-badge)](https://open-mpc.github.io/install.html)
 
-[Plugins](#plugins) ? [Tools & apps](#tools--apps) ? [Credits](#credits)
+[Plugins](#plugins) · [Tools & apps](#tools--apps) · [Credits](#credits)
 
 </div>
 
@@ -34,7 +34,8 @@ the Latest badge always shows the current version.
   interpolator, continuous-phase tremolo, stereo reverb and tone shelves.
 - 8 `Sound: ...` presets in the MPC PRESET menu that set every Q-Link except
   Makam (leaving the selected makam untouched), and a `BAGLAMA+` touchscreen skin.
-- Builds for **Gen1 (armv7)** and **Gen2 (aarch64)** in one portable plugin folder.
+- Builds for **Gen1 (armv7)** and **Gen2 (aarch64)** in one portable plugin
+  folder (verified on MPC One+ Gen1; the Gen2 aarch64 build is untested).
 
 More MPC ports of [Safwan Matni](https://plugins4free.com/dev/14)'s freeware
 instruments are planned, with his permission (he kindly allows his VST plugins
