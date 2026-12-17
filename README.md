@@ -32,8 +32,8 @@ the Latest badge always shows the current version.
   black keys snap to the scale, and the scale is tuned at comma positions.
 - Six original SoundFont samples through an 8-tap Hann-windowed-sinc
   interpolator, continuous-phase tremolo, stereo reverb and tone shelves.
-- 23 presets (`Makam: ...`, `Sound: ...`) in the MPC PRESET menu and an
-  `BAGLAMA+` touchscreen skin.
+- 8 `Sound: ...` presets in the MPC PRESET menu that set every Q-Link except
+  Makam (leaving the selected makam untouched), and a `BAGLAMA+` touchscreen skin.
 - Builds for **Gen1 (armv7)** and **Gen2 (aarch64)** in one portable plugin folder.
 
 More MPC ports of [Safwan Matni](https://plugins4free.com/dev/14)'s freeware
