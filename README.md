@@ -2,13 +2,13 @@
 
 # Leirrhea
 
-**Audio plugins and ports for Akai MPC standalone.**
+**Audio plugins, ports and tools for Akai MPC standalone.**
 Free, open source, and built on the machines they run on.
 
 [![MPC plugin store](https://img.shields.io/badge/MPC%20plugin%20store-browse-ff6a00?style=for-the-badge)](https://open-mpc.github.io/)
 [![Install guide](https://img.shields.io/badge/How%20to%20install-2b2f36?style=for-the-badge)](https://open-mpc.github.io/install.html)
 
-[Plugins](#plugins) ? [Credits](#credits)
+[Plugins](#plugins) ? [Tools & apps](#tools--apps) ? [Credits](#credits)
 
 </div>
 
@@ -40,6 +40,15 @@ More MPC ports of [Safwan Matni](https://plugins4free.com/dev/14)'s freeware
 instruments are planned, with his permission (he kindly allows his VST plugins
 to be ported for people to make music with).
 
+## Tools & apps
+
+| | App | What it is | Platform | Latest |
+|---|---|---|---|---|
+| <a href="https://github.com/leirrhea/mpc-virtual-controller"><img src="https://raw.githubusercontent.com/leirrhea/mpc-virtual-controller/main/previews/preview_wide.png" width="160" alt="MPC Virtual Controller"></a> | **[MPC Virtual Controller](https://github.com/leirrhea/mpc-virtual-controller)** | Windows desktop remote for MPC One/One+: live screen and touch, hardware buttons, pads with LED colours, Q-Link knobs/dial with rotation feedback, button LEDs, 5 panel skins and a widescreen Expander layout | Windows exe | [![release](https://img.shields.io/github/v/release/leirrhea/mpc-virtual-controller?include_prereleases&label=&color=2b2f36&labelColor=2b2f36)](https://github.com/leirrhea/mpc-virtual-controller/releases/latest) |
+
+Requires the free [mpc-addin-remote](https://github.com/jacob-sabella/mpc-addin-remote)
+add-in and SSH on the MPC; the standalone exe needs no Python or MPC desktop software.
+
 ## Credits
 
 - **Baglama+** original instrument, sound design and samples:
@@ -53,5 +62,7 @@ to be ported for people to make music with).
   (MIT) and the public [MPC SDK](https://github.com/inmusic-software/mpc-sdk) docs.
 - Reverse-engineering tools used for the port (not distributed): Ghidra (NSA,
   Apache-2.0), REA (morluto/rea, MIT), pefile, capstone.
+- **mpc-addin-remote** by jacob-sabella (MIT) - the on-device add-in used by the
+  MPC Virtual Controller for the control API and live screen stream.
 
 *Unofficial projects; not affiliated with or endorsed by Akai Professional / inMusic.*
