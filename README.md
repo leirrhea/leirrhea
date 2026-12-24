@@ -7,8 +7,9 @@ Free, open source, and built on the machines they run on.
 
 [![MPC plugin store](https://img.shields.io/badge/MPC%20plugin%20store-browse-ff6a00?style=for-the-badge)](https://open-mpc.github.io/)
 [![Install guide](https://img.shields.io/badge/How%20to%20install-2b2f36?style=for-the-badge)](https://open-mpc.github.io/install.html)
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-support-ffdd00?style=for-the-badge&logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/leirrhea)
 
-[Plugins](#plugins) · [Tools & apps](#tools--apps) · [Credits](#credits)
+[Plugins](#plugins) · [Tools & apps](#tools--apps) · [Credits](#credits) · [Support](#support)
 
 </div>
 
@@ -69,5 +70,11 @@ by the MPC ? **no mpc-addin-remote required** (that add-in is only for MPC Virtu
   Apache-2.0), REA (morluto/rea, MIT), pefile, capstone.
 - **mpc-addin-remote** by jacob-sabella (MIT) - the on-device add-in used by the
   MPC Virtual Controller for the control API and live screen stream.
+
+## Support
+
+If these plugins and tools are useful to you, you can buy me a coffee:
+
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-leirrhea-ffdd00?style=for-the-badge&logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/leirrhea)
 
 *Unofficial projects; not affiliated with or endorsed by Akai Professional / inMusic.*
