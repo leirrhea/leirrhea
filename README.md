@@ -53,7 +53,7 @@ Requires the free [mpc-addin-remote](https://github.com/jacob-sabella/mpc-addin-
 add-in and SSH on the MPC; the standalone exe needs no Python or MPC desktop software.
 The Crossfader A/B generator runs in the browser; the downloaded controller script needs
 MPC OS 3.11+ with **Unverified Controller Scripts** enabled and a MIDI controller/port seen
-by the MPC ? **no mpc-addin-remote required** (that add-in is only for MPC Virtual Controller).
+by the MPC → **no mpc-addin-remote required** (that add-in is only for MPC Virtual Controller).
 
 ## Credits
 
