@@ -5,11 +5,11 @@
 **Audio plugins, ports and tools for Akai MPC standalone.**
 Free, open source, and built on the machines they run on.
 
-[![MPC plugin store](https://img.shields.io/badge/MPC%20plugin%20store-browse-ff6a00?style=for-the-badge)](https://open-mpc.github.io/)
+[![Open MPC Catalog](assets/open-mpc-catalog.png)](https://open-mpc.github.io/)
 [![Install guide](https://img.shields.io/badge/How%20to%20install-2b2f36?style=for-the-badge)](https://open-mpc.github.io/install.html)
 [![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-support-ffdd00?style=for-the-badge&logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/leirrhea)
 
-[Plugins](#plugins) · [Tools & apps](#tools--apps) · [Credits](#credits) · [Support](#support)
+[Plugins](#plugins) · [Scripts, tools & apps](#scripts-tools--apps) · [Credits](#credits) · [Support](#support)
 
 </div>
 
@@ -23,7 +23,7 @@ the Latest badge always shows the current version.
 
 | | Plugin | What it is | Type | Latest |
 |---|---|---|---|---|
-| <a href="https://github.com/leirrhea/mpc-vst-banglama"><img src="https://raw.githubusercontent.com/leirrhea/mpc-vst-banglama/main/art/tile.png" width="120" alt="Baglama+"></a> | **[Baglama+](https://github.com/leirrhea/mpc-vst-banglama)** | MPC port of Safwan Matni's Baglama+ with AEU 53-TET makam scales, tremolo, reverb, tone shaping and presets | instrument | [![release](https://img.shields.io/github/v/release/leirrhea/mpc-vst-banglama?include_prereleases&label=&color=2b2f36&labelColor=2b2f36)](https://github.com/leirrhea/mpc-vst-banglama/releases/latest) |
+| [![Baglama+](assets/baglama-plus.png)](https://github.com/leirrhea/mpc-vst-banglama) | **[Baglama+](https://github.com/leirrhea/mpc-vst-banglama)** | MPC port of Safwan Matni's Baglama+ with AEU 53-TET makam scales, tremolo, reverb, tone shaping and presets | instrument | [![release](https://img.shields.io/github/v/release/leirrhea/mpc-vst-banglama?include_prereleases&label=&color=2b2f36&labelColor=2b2f36)](https://github.com/leirrhea/mpc-vst-banglama/releases/latest) |
 
 ### Baglama+ highlights
 
@@ -42,18 +42,28 @@ More MPC ports of [Safwan Matni](https://plugins4free.com/dev/14)'s freeware
 instruments are planned, with his permission (he kindly allows his VST plugins
 to be ported for people to make music with).
 
-## Tools & apps
+## Scripts, tools & apps
 
-| | App | What it is | Platform | Latest |
+| | App / script | What it is | Platform | Latest |
 |---|---|---|---|---|
-| <a href="https://github.com/leirrhea/mpc-virtual-controller"><img src="https://raw.githubusercontent.com/leirrhea/mpc-virtual-controller/main/mpc_icon.png" width="96" alt="MPC Virtual Controller"></a> | **[MPC Virtual Controller](https://github.com/leirrhea/mpc-virtual-controller)** | Windows desktop remote for MPC One/One+: live screen and touch, hardware buttons, pads with LED colours, Q-Link knobs/dial with rotation feedback, button LEDs, 5 panel skins and a widescreen Expander layout | Windows exe | [![release](https://img.shields.io/github/v/release/leirrhea/mpc-virtual-controller?include_prereleases&label=&color=2b2f36&labelColor=2b2f36)](https://github.com/leirrhea/mpc-virtual-controller/releases/latest) |
-| <a href="https://github.com/leirrhea/mpc-crossfader"><img src="https://raw.githubusercontent.com/leirrhea/mpc-crossfader/main/docs/icon.png" width="96" alt="MPC Crossfader A/B"></a> | **[MPC Crossfader A/B](https://github.com/leirrhea/mpc-crossfader)** ([generator](https://leirrhea.github.io/mpc-crossfader/)) | Browser generator + MPC OS 3.11 controller script (`mvcTouchfader.lua`) that maps any MIDI channel/CC and input port to the Project Crossfader (Crossfader 1, A/B) on MPC hardware without a Touch Strip or Force crossfader; pick a channel/CC and download the `.lua`/`.ini` | Web + MPC script | [![generator](https://img.shields.io/badge/generator-open-e83657?style=flat-square&labelColor=2b2f36)](https://leirrhea.github.io/mpc-crossfader/) |
+| [![MPC Virtual Controller](assets/virtual-controller.png)](https://github.com/leirrhea/mpc-virtual-controller) | **[MPC Virtual Controller](https://github.com/leirrhea/mpc-virtual-controller)** | Windows desktop remote for MPC One/One+: live screen and touch, hardware buttons, pads with LED colours, Q-Link knobs/dial with rotation feedback, button LEDs, 5 panel skins and a widescreen Expander layout | Windows exe | [![release](https://img.shields.io/github/v/release/leirrhea/mpc-virtual-controller?include_prereleases&label=&color=2b2f36&labelColor=2b2f36)](https://github.com/leirrhea/mpc-virtual-controller/releases/latest) |
+| [![MPC Crossfader A/B](assets/crossfader.png)](https://github.com/leirrhea/mpc-crossfader) | **[MPC Crossfader A/B](https://github.com/leirrhea/mpc-crossfader)** ([generator](https://leirrhea.github.io/mpc-crossfader/)) | Browser generator + MPC OS 3.11 controller script (`mvcTouchfader.lua`) that maps any MIDI channel/CC and input port to the Project Crossfader (Crossfader 1, A/B) on MPC hardware without a Touch Strip or Force crossfader; pick a channel/CC and download the `.lua`/`.ini` | Web + MPC script | [![generator](https://img.shields.io/badge/generator-open-e83657?style=flat-square&labelColor=2b2f36)](https://leirrhea.github.io/mpc-crossfader/) |
+| [![MPC USB ASIO](assets/usb-audio.png)](https://github.com/leirrhea/mpc-usb-audio) | **[MPC USB ASIO](https://github.com/leirrhea/mpc-usb-audio)** | Windows ASIO driver + MPC USB audio add-in: 32 inputs / 6 outputs at 44.1 kHz over USB Audio 2.0, no controller app or SSH; verified on MPC One+ (MPC OS 3.11) | Windows ASIO + MPC add-in | [![release](https://img.shields.io/github/v/release/leirrhea/mpc-usb-audio?include_prereleases&label=&color=2b2f36&labelColor=2b2f36)](https://github.com/leirrhea/mpc-usb-audio/releases/latest) |
+| [![MPC Control Map](assets/control-map.png)](https://github.com/leirrhea/mpc-control-map) | **[MPC Control Map](https://github.com/leirrhea/mpc-control-map)** | Non-VST2 mode-menu launcher app for MPC OS 3.11: maps any MIDI channel/CC and input port to the Project Crossfader A/B and Q-Links 1-16 at the same time, with LEARN, live CC monitor and saved app presets | MPC launcher app | [![release](https://img.shields.io/github/v/release/leirrhea/mpc-control-map?include_prereleases&label=&color=2b2f36&labelColor=2b2f36)](https://github.com/leirrhea/mpc-control-map/releases/latest) |
+| [![DupeTrack](assets/dupetrack.png)](https://github.com/leirrhea/mpc-lua-scripts) | **[DupeTrack](https://github.com/leirrhea/mpc-lua-scripts)** | MPC OS 3.11+ Lua script: MPC's own Duplicate Track also copies the track's MIDI (notes, automation, clip data) and event-mutes the duplicate (orange MIDI icon) across Track Mute groups A-H (T01-T128) | MPC OS 3.11+ script | [![release](https://img.shields.io/github/v/release/leirrhea/mpc-lua-scripts?include_prereleases&label=&color=2b2f36&labelColor=2b2f36)](https://github.com/leirrhea/mpc-lua-scripts/releases/latest) |
 
-Requires the free [mpc-addin-remote](https://github.com/jacob-sabella/mpc-addin-remote)
-add-in and SSH on the MPC; the standalone exe needs no Python or MPC desktop software.
-The Crossfader A/B generator runs in the browser; the downloaded controller script needs
-MPC OS 3.11+ with **Unverified Controller Scripts** enabled and a MIDI controller/port seen
-by the MPC → **no mpc-addin-remote required** (that add-in is only for MPC Virtual Controller).
+Requirements:
+
+- **MPC Virtual Controller** needs the free [mpc-addin-remote](https://github.com/jacob-sabella/mpc-addin-remote)
+  add-in and SSH on the MPC; the standalone exe needs no Python or MPC desktop software.
+- **MPC Crossfader A/B**: the browser generator needs no add-in; the downloaded controller script needs
+  MPC OS 3.11+ with **Unverified Controller Scripts** enabled and a MIDI controller/port seen by the MPC.
+- **MPC USB ASIO** needs Windows plus the MPC USB audio add-in on MPC OS 3.11 (the SSH installer builds and
+  installs it); no `mpc-addin-remote` is needed for the audio driver or add-in.
+- **MPC Control Map** needs MPC OS 3.11, the Launchers enhancement and the Open MPC Plugin Manager's
+  display shim (`openmpc-pm-shim.so`).
+- **DupeTrack** needs MPC OS 3.11+ with **Unverified Controller Scripts** enabled; no add-in or SSH is needed
+  on the MPC.
 
 ## Credits
 
