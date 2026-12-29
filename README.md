@@ -1,11 +1,12 @@
 <div align="center">
 
+[![Open MPC Catalog](assets/open-mpc-catalog.png)](https://open-mpc.github.io/)
+
 # Leirrhea
 
 **Audio plugins, ports and tools for Akai MPC standalone.**
 Free, open source, and built on the machines they run on.
 
-[![Open MPC Catalog](assets/open-mpc-catalog.png)](https://open-mpc.github.io/)
 [![Install guide](https://img.shields.io/badge/How%20to%20install-2b2f36?style=for-the-badge)](https://open-mpc.github.io/install.html)
 [![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-support-ffdd00?style=for-the-badge&logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/leirrhea)
 
