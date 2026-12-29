@@ -9,7 +9,15 @@ Free, open source, and built on the machines they run on.
 [![Install guide](https://img.shields.io/badge/How%20to%20install-2b2f36?style=for-the-badge)](https://open-mpc.github.io/install.html)
 [![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-support-ffdd00?style=for-the-badge&logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/leirrhea)
 
-[Plugins](#plugins) · [Scripts, tools & apps](#scripts-tools--apps) · [Credits](#credits) · [Support](#support)
+[![Latest release](https://img.shields.io/github/v/release/leirrhea/mpc-lua-scripts?label=latest%20release&color=FF7A1A&style=for-the-badge&sort=semver)](https://github.com/leirrhea/mpc-lua-scripts/releases/latest)
+[![Platforms](https://img.shields.io/badge/MPC%20OS%203.11%2B%20%C2%B7%20Windows%20x64%20%C2%B7%20MPC%20add-in-2C2C32?style=for-the-badge)](#scripts-tools--apps)
+[![License: MIT](https://img.shields.io/badge/license-MIT-2C2C32?style=for-the-badge)](#licence)
+
+[**⬇&nbsp;Latest download**](https://github.com/leirrhea/mpc-lua-scripts/releases/latest) &nbsp;·&nbsp;
+[**🛒&nbsp;Open MPC Catalog**](https://open-mpc.github.io/) &nbsp;·&nbsp;
+[**🎛&nbsp;Plugins**](#plugins) &nbsp;·&nbsp;
+[**🧩&nbsp;Scripts & tools**](#scripts-tools--apps) &nbsp;·&nbsp;
+[**☕&nbsp;Support**](#support)
 
 </div>
 
@@ -64,6 +72,11 @@ Requirements:
   display shim (`openmpc-pm-shim.so`).
 - **DupeTrack** needs MPC OS 3.11+ with **Unverified Controller Scripts** enabled; no add-in or SSH is needed
   on the MPC.
+
+## Licence
+
+Project code is MIT unless a project's README says otherwise; third-party components keep their own licences
+(see the project repositories and Credits below).
 
 ## Credits
 
