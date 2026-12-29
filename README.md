@@ -10,7 +10,8 @@ Free, open source, and built on the machines they run on.
 [![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-support-ffdd00?style=for-the-badge&logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/leirrhea)
 
 [![Latest release](https://img.shields.io/github/v/release/leirrhea/mpc-lua-scripts?label=latest%20release&color=FF7A1A&style=for-the-badge&sort=semver)](https://github.com/leirrhea/mpc-lua-scripts/releases/latest)
-[![Platforms](https://img.shields.io/badge/MPC%20OS%203.11%2B%20%C2%B7%20Windows%20x64%20%C2%B7%20MPC%20add-in-2C2C32?style=for-the-badge)](#scripts-tools--apps)
+[![Platforms](https://img.shields.io/badge/MPC%20OS%203.11%2B%20%C2%B7%20Windows%20x64%20%C2%B7%20MPC%20add--in-2C2C32?style=for-the-badge)](#scripts-tools--apps)
+[![CI](https://img.shields.io/github/actions/workflow/status/leirrhea/leirrhea/ci.yml?branch=main&label=tests&style=for-the-badge)](https://github.com/leirrhea/leirrhea/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-2C2C32?style=for-the-badge)](#licence)
 
 [**⬇&nbsp;Latest download**](https://github.com/leirrhea/mpc-lua-scripts/releases/latest) &nbsp;·&nbsp;
